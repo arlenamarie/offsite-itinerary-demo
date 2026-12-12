@@ -1,0 +1,4 @@
+# Netlify response headers. Asks search engines not to index any file of the demo,
+# including the data snapshot and the avatars, which the page tag cannot cover.
+/*
+  X-Robots-Tag: noindex, nofollow

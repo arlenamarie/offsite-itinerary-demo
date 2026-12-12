@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="t-dashiell">
+<title id="t-dashiell">Illustrated avatar of Dashiell Varga, a fictional person</title>
+<defs><clipPath id="clip-dashiell"><circle cx="60" cy="60" r="60"/></clipPath></defs>
+<circle cx="60" cy="60" r="60" fill="#EFE1CF"/>
+<g clip-path="url(#clip-dashiell)">
+<path fill="#7B3F2E" d="M16 122c0-24 20-32 44-32s44 8 44 32z"/>
+<path fill="#F7F4EE" d="M50 90l10 13 10-13q-10 6-20 0z"/>
+<path fill="none" stroke="#592d21" stroke-width="1.6" stroke-linejoin="round" d="M50 90l10 13 10-13"/>
+<path fill="#c39b7a" d="M53 70v17q7 6 14 0V70z"/>
+<ellipse cx="40" cy="55" rx="3.2" ry="4.6" fill="#E3B48E"/><ellipse cx="80" cy="55" rx="3.2" ry="4.6" fill="#E3B48E"/>
+<ellipse cx="60" cy="52" rx="20" ry="23" fill="#E3B48E"/>
+<path fill="#3B2A21" d="M40.6 57c1 17 11 21.5 19.4 21.5S78.4 74 79.4 57C76 66 70 69 60 69s-16-3-19.4-12z"/>
+<path fill="#3B2A21" d="M39 52C34 30 48 23 60 24c14-1 26 7 21 28-2-8-5-12-11-13-4 4-10 1-14 3-6 2-12 0-17 10z"/>
+<circle cx="52" cy="55" r="2" fill="#2B2A2A"/><circle cx="68" cy="55" r="2" fill="#2B2A2A"/>
+<path fill="none" stroke="#3B2A21" stroke-width="1.6" stroke-linecap="round" d="M48 50q4-2.5 8 0M64 50q4-2.5 8 0"/>
+<path fill="none" stroke="#c39b7a" stroke-width="1.6" stroke-linecap="round" d="M60 57q-2.5 5 .5 6.5"/>
+<path fill="none" stroke="#F7F4EE" stroke-width="1.8" stroke-linecap="round" d="M54 66q6 4.5 12 0"/>
+</g>
+</svg>

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="A fictional three-day executive offsite itinerary: attendee view and host view. Every firm, person and event shown is invented.">
+<meta name="theme-color" content="#14213d">
+<!-- A demo full of invented names: shared by link, kept out of search results. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Offsite itinerary (fictional demo)</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="styles.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script type="module" src="src/app.js"></script>
+</head>
+<body data-view="attendee">
+<header class="top">
+  <div class="brand">
+    <span class="firm" id="firm">Offsite</span>
+    <span class="event" id="event">Itinerary</span>
+  </div>
+  <div class="views" role="group" aria-label="View">
+    <button type="button" data-view="attendee" aria-pressed="true">Attendee</button>
+    <button type="button" data-view="host" aria-pressed="false">Host</button>
+  </div>
+</header>
+<p class="fiction">Fictional demo. The firm, the people and every event are invented.</p>
+
+<main class="layout">
+  <section class="stage" aria-label="Map and playback">
+    <div id="map" role="application" aria-label="Map of where each attendee is at the selected time"></div>
+    <div class="transport">
+      <button type="button" id="play" class="play" aria-label="Play" aria-pressed="false">
+        <svg class="i-play" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        <svg class="i-pause" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+      </button>
+      <input type="range" id="scrub" min="0" max="1000" step="1" value="0" aria-label="Time">
+      <div class="clock" aria-live="off"><span id="clock-day">&nbsp;</span><span id="clock-time">&nbsp;</span></div>
+      <button type="button" id="speed" class="speed" aria-label="Playback speed 1x">1x</button>
+    </div>
+  </section>
+
+  <section class="panel" aria-label="Details">
+    <div id="notice" class="notice" hidden></div>
+    <nav id="tabs" class="tabs" aria-label="Sections"></nav>
+    <div id="panel"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>People waiting at the edge of the map sit in the direction they are travelling from. Paths on the map are schematic, not real routes. Positions are worked out from the schedule; this page never asks for anyone's location.</p>
+  <p>Food preferences in this demo are limited to a few neutral options because its data is public. A real event would offer the full list and show each person's entry only to that person and the host, behind a sign-in.</p>
+  <p>All times are Washington, DC time. Everything shown is fictional.</p>
+</footer>
+
+<dialog id="sheet" class="sheet" aria-label="Details"></dialog>
+<p id="fatal" class="fatal" hidden>This demo could not load its data. Please reload the page.</p>
+<noscript><p class="fatal">This demo needs JavaScript to show the itinerary.</p></noscript>
+</body>
+</html>

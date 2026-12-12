@@ -1,0 +1,20 @@
+change_id,at,author,entity,entity_id,field,old_value,new_value,message,audience
+ch-01,2027-04-20T08:20,Cormac Ellery,travel,t-ximena,est_depart,,2027-04-20T10:05,"Ximena's flight from Mexico City is leaving late, now 10:05 AM local time.",host
+ch-02,2027-04-20T08:20,Cormac Ellery,travel,t-ximena,est_arrive,,2027-04-20T16:25,"Ximena now lands at IAD at 4:25 PM, 2 hours 55 minutes late, and will miss the Americas pipeline review.",host
+ch-03,2027-04-20T08:35,Cormac Ellery,travel,t-ximena,car_depart,2027-04-20T14:15,2027-04-20T17:10,Car 2 pickup for Ximena moved to 5:10 PM to meet the delayed flight.,host
+ch-04,2027-04-20T08:35,Cormac Ellery,travel,t-ximena,checked_in,2027-04-20T15:10,2027-04-20T18:05,Ximena's hotel check-in is now expected at 6:05 PM.,host
+ch-05,2027-04-20T12:50,Cormac Ellery,car,c-4,vehicle,suv,sedan,The car service swapped Car 4 from an SUV to a sedan.,host
+ch-06,2027-04-20T12:50,Cormac Ellery,car,c-4,capacity,5,3,Car 4 now seats 3. Four people are booked on its 2:20 PM run from DCA.,host
+ch-07,2027-04-20T14:00,Cormac Ellery,travel,t-rafael,car_id,c-4,c-6,"Rafael, you are now in Car 6 from DCA. Same 2:20 PM pickup, same meeting point.",both
+ch-08,2027-04-20T15:05,Wren Halloway,person,p-dashiell,rsvp_status,unconfirmed,confirmed,Dash confirmed attendance for all three days.,host
+ch-09,2027-04-20T15:30,Wren Halloway,event,e-d1-dinner,start,2027-04-20T19:30,2027-04-20T20:00,"Opening dinner moved to 8:00 PM so late arrivals can join. Same place, Plumwright in Shaw.",both
+ch-10,2027-04-20T15:30,Wren Halloway,event,e-d1-dinner,end,2027-04-20T21:30,2027-04-20T22:00,Opening dinner now ends at 10:00 PM.,host
+ch-11,2027-04-20T16:10,Wren Halloway,attendance,e-d1-dinner|p-sayuri,response,needsAction,accepted,Sayuri accepted the opening dinner.,host
+ch-12,2027-04-21T17:15,Wren Halloway,event,e-d3-breakfast,venue_id,v-larkmoor,v-office,"Thursday's working breakfast moves to the office. Same time, 7:30 AM.",both
+ch-13,2027-04-23T06:40,Cormac Ellery,travel,t-isadora-home,number,843,845,"Isadora, your flight home (Aerovia Jacaranda 843) is cancelled. You are rebooked on flight 845 tonight at 9:40 PM.",both
+ch-14,2027-04-23T06:40,Cormac Ellery,travel,t-isadora-home,est_depart,,2027-04-23T21:40,"Isadora's flight home now leaves IAD at 9:40 PM, 10 hours 30 minutes later than planned.",host
+ch-15,2027-04-23T06:40,Cormac Ellery,travel,t-isadora-home,est_arrive,,2027-04-24T08:30,Isadora now lands in Sao Paulo at 8:30 AM on Saturday.,host
+ch-16,2027-04-23T06:50,Cormac Ellery,travel,t-isadora-home,car_id,c-1,c-3,Isadora moves from Car 1 to Car 3 for a later run to IAD.,host
+ch-17,2027-04-23T06:50,Cormac Ellery,travel,t-isadora-home,car_depart,2027-04-23T07:20,2027-04-23T18:00,"Isadora, your car to Dulles now leaves the Larkmoor at 6:00 PM. Late checkout is arranged.",both
+ch-18,2027-04-23T06:50,Cormac Ellery,travel,t-isadora-home,car_arrive,2027-04-23T08:15,2027-04-23T18:55,Car 3 is now due at IAD at 6:55 PM.,host
+ch-19,2027-04-23T06:50,Cormac Ellery,travel,t-isadora-home,checked_out,2027-04-23T07:05,2027-04-23T17:45,Isadora's checkout moves to 5:45 PM.,host

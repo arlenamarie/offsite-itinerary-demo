@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="t-tanvi">
+<title id="t-tanvi">Illustrated avatar of Tanvi Kalyanpur, a fictional person</title>
+<defs><clipPath id="clip-tanvi"><circle cx="60" cy="60" r="60"/></clipPath></defs>
+<circle cx="60" cy="60" r="60" fill="#DCE8D5"/>
+<g clip-path="url(#clip-tanvi)">
+<circle cx="60" cy="19" r="9.5" fill="#1F1B1A"/>
+<path fill="#7A2E3A" d="M16 122c0-24 20-32 44-32s44 8 44 32z"/>
+<path fill="#F7F4EE" d="M50 90l10 13 10-13q-10 6-20 0z"/>
+<path fill="none" stroke="#58212a" stroke-width="1.6" stroke-linejoin="round" d="M50 90l10 13 10-13"/>
+<path fill="#9f6d4a" d="M53 70v17q7 6 14 0V70z"/>
+<ellipse cx="40" cy="55" rx="3.2" ry="4.6" fill="#B97F56"/><ellipse cx="80" cy="55" rx="3.2" ry="4.6" fill="#B97F56"/>
+<ellipse cx="60" cy="52" rx="20" ry="23" fill="#B97F56"/>
+<path fill="#1F1B1A" d="M40 50C38 30 50 27 60 28c10-1 22 2 20 22-2-10-10-16-20-19-10 3-18 9-20 19z"/>
+<circle cx="52" cy="55" r="2" fill="#2B2A2A"/><circle cx="68" cy="55" r="2" fill="#2B2A2A"/>
+<path fill="none" stroke="#1F1B1A" stroke-width="1.6" stroke-linecap="round" d="M48 50q4-2.5 8 0M64 50q4-2.5 8 0"/>
+<path fill="none" stroke="#9f6d4a" stroke-width="1.6" stroke-linecap="round" d="M60 57q-2.5 5 .5 6.5"/>
+<path fill="none" stroke="#7A3B2E" stroke-width="1.8" stroke-linecap="round" d="M54 66q6 4.5 12 0"/>
+<circle cx="40" cy="61.5" r="1.9" fill="#E0B040"/><circle cx="80" cy="61.5" r="1.9" fill="#E0B040"/>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+key,value
+firm_name,Quillmere Global
+event_name,Washington Leadership Offsite 2027
+event_tz,America/New_York
+start_date,2027-04-20
+end_date,2027-04-22
+staged_moment,2027-04-20T13:45
+play_seconds,50
+delay_threshold_min,15
+unconfirmed_window_hours,24
+car_empty_seats_flag,3
+tz_shift_threshold_hours,8
+early_session_before,09:00
+tight_run_international_min,120
+tight_run_domestic_min,75
+tight_run_train_min,20
+demo_domain,quillmere.example

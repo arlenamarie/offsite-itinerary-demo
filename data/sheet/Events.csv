@@ -1,0 +1,16 @@
+event_id,title,description,start,end,time_zone,venue_id,status,type,is_meal,dietary_supported
+e-d1-americas,Americas pipeline review,A first pass through the deal pipeline across the Americas before the full group meets.,2027-04-20T16:00,2027-04-20T17:00,,v-office,confirmed,session,,
+e-d1-reception,Welcome reception,Drinks and small plates on the terrace. Badges and welcome packs are at the door.,2027-04-20T18:00,2027-04-20T19:15,,v-ashgrove,confirmed,reception,,
+e-d1-dinner,Opening dinner,Seated dinner. Imogen opens the offsite with a short welcome.,2027-04-20T19:30,2027-04-20T21:30,,v-plumwright,confirmed,dinner,yes,"vegetarian,vegan,pescatarian,no shellfish"
+e-d2-breakfast,Breakfast at the Larkmoor,Buffet breakfast in the hotel dining room. Cars leave for the office at 8:15.,2027-04-21T07:30,2027-04-21T08:15,,v-larkmoor,confirmed,breakfast,yes,"vegetarian,vegan,pescatarian,no shellfish"
+e-d2-year-ahead,The year ahead,Firm strategy and priorities for the next twelve months.,2027-04-21T08:30,2027-04-21T10:00,,v-office,confirmed,session,,
+e-d2-regions,Regional outlooks,"Twenty minutes per region, then open discussion.",2027-04-21T10:30,2027-04-21T12:30,,v-office,confirmed,session,,
+e-d2-risk,Risk and portfolio review,Where the portfolio is concentrated and what would change the view.,2027-04-21T14:00,2027-04-21T15:15,,v-office,confirmed,session,,
+e-d2-breakout-pm,Breakout: private markets,Deal sourcing and pacing for the next two funds.,2027-04-21T15:30,2027-04-21T17:00,,v-office,confirmed,session,,
+e-d2-breakout-ops,Breakout: operating model,"How the firm runs: systems, reporting and decision rights.",2027-04-21T15:30,2027-04-21T17:00,,v-sablewood,confirmed,session,,
+e-d2-dinner,Team dinner at the Wharf,Shared plates by the water. Cars leave both hotels at 6:30.,2027-04-21T19:00,2027-04-21T21:00,,v-saltmarsh,confirmed,dinner,yes,"vegetarian,pescatarian,no shellfish"
+e-d3-breakfast,Working breakfast,Breakfast with a short review of the notes from day two.,2027-04-22T07:30,2027-04-22T08:15,,v-larkmoor,confirmed,breakfast,yes,"vegetarian,vegan,pescatarian,no shellfish"
+e-d3-portfolio,Portfolio deep dive,Three positions in detail and what each team would do differently.,2027-04-22T08:30,2027-04-22T10:30,,v-office,confirmed,session,,
+e-d3-commitments,Commitments and owners,Every decision from the offsite gets a named owner and a date.,2027-04-22T11:00,2027-04-22T12:30,,v-office,confirmed,session,,
+e-d3-roundtable,Client roundtable,Optional. An informal conversation with a small group of long-standing clients.,2027-04-22T14:00,2027-04-22T15:30,,v-office,tentative,session,,
+e-d3-dinner,Closing dinner,A last dinner together before flights home.,2027-04-22T18:30,2027-04-22T20:30,,v-fennel-yard,confirmed,dinner,yes,"vegetarian,vegan,pescatarian,no shellfish"

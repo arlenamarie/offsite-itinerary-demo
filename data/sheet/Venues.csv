@@ -1,0 +1,24 @@
+venue_id,name,type,code,neighborhood,city,lat,lng,time_zone
+v-gru,Sao Paulo Guarulhos International Airport,origin,GRU,,"Sao Paulo, Brazil",-23.4356,-46.4731,America/Sao_Paulo
+v-blr,Kempegowda International Airport,origin,BLR,,"Bangalore, India",13.1986,77.7066,Asia/Kolkata
+v-nbo,Jomo Kenyatta International Airport,origin,NBO,,"Nairobi, Kenya",-1.3192,36.9278,Africa/Nairobi
+v-sin,Singapore Changi Airport,origin,SIN,,Singapore,1.3644,103.9915,Asia/Singapore
+v-lhr,London Heathrow Airport,origin,LHR,,"London, United Kingdom",51.4700,-0.4543,Europe/London
+v-hnd,Tokyo Haneda Airport,origin,HND,,"Tokyo, Japan",35.5494,139.7798,Asia/Tokyo
+v-mex,Mexico City International Airport,origin,MEX,,"Mexico City, Mexico",19.4361,-99.0719,America/Mexico_City
+v-yyz,Toronto Pearson International Airport,origin,YYZ,,"Toronto, Canada",43.6777,-79.6248,America/Toronto
+v-ord,Chicago O'Hare International Airport,origin,ORD,,"Chicago, United States",41.9742,-87.9073,America/Chicago
+v-lga,LaGuardia Airport,origin,LGA,,"New York, United States",40.7769,-73.8740,America/New_York
+v-mia,Miami International Airport,origin,MIA,,"Miami, United States",25.7959,-80.2870,America/New_York
+v-nyp,New York Penn Station,origin,NYP,,"New York, United States",40.7506,-73.9935,America/New_York
+v-dca,Ronald Reagan Washington National Airport,arrival,DCA,,"Arlington, United States",38.8512,-77.0402,America/New_York
+v-iad,Washington Dulles International Airport,arrival,IAD,,"Dulles, United States",38.9531,-77.4565,America/New_York
+v-bwi,Baltimore/Washington International Thurgood Marshall Airport,arrival,BWI,,"Linthicum, United States",39.1754,-76.6684,America/New_York
+v-was,Washington Union Station,arrival,WAS,Capitol Hill,"Washington, United States",38.8977,-77.0063,America/New_York
+v-larkmoor,The Larkmoor Hotel,hotel,,Penn Quarter,"Washington, United States",38.896,-77.023,America/New_York
+v-sablewood,Hotel Sablewood,hotel,,West End,"Washington, United States",38.905,-77.051,America/New_York
+v-office,Quillmere Global Washington Office,office,,Downtown,"Washington, United States",38.901,-77.033,America/New_York
+v-plumwright,Plumwright,restaurant,,Shaw,"Washington, United States",38.912,-77.022,America/New_York
+v-saltmarsh,Saltmarsh Table,restaurant,,The Wharf,"Washington, United States",38.879,-77.023,America/New_York
+v-fennel-yard,Fennel Yard,restaurant,,Georgetown,"Washington, United States",38.905,-77.063,America/New_York
+v-ashgrove,Ashgrove Terrace,reception,,Dupont Circle,"Washington, United States",38.910,-77.043,America/New_York
